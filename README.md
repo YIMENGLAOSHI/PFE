@@ -3,12 +3,12 @@
 
 > [!IMPORTANT]
 > **🔒 本仓已归档（只读）** · `Lean` · 最后推送 2026-11-28 · 251 次提交 · **地基线 · TOE-SYLVA**
-> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/yimeng2026/garden-registry)。
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)。
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 > **工程定位**：为代理模型建立的精密拟合工程方法论体系——用拟合模型安全、可信、可部署地替代昂贵仿真或真实实验。PFE 是工程工具，不是物理理论。
 >
-> 与 [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) 的关系：SYLVA 是学术总纲（严格形式化），PFE 是工程应用（数值验证与工程部署）。
+> 与 [TOE-SYLVA](https://github.com/YIMENGLAOSHI/TOE-SYLVA) 的关系：SYLVA 是学术总纲（严格形式化），PFE 是工程应用（数值验证与工程部署）。
 
 ---
 
@@ -190,7 +190,7 @@ TOE-SYLVA（学术严格）              PFE（工程有效）
 
 MIT License — 工程成果开源，学术引用请指向 TOE-SYLVA。第三方派生内容与许可见 [NOTICE.md](NOTICE.md)。
 
-证据记录格式见 [yimeng2026/evidence-schema](https://github.com/yimeng2026/evidence-schema)。
+证据记录格式见 [yimeng2026/evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema)。
 
 ## 联系
 
