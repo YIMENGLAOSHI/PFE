@@ -1,3 +1,19 @@
+---
+title: "信息几何与统计力学深度联系"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "信息几何"
+  - "统计力学"
+  - "Fisher度规"
+  - "接触几何"
+  - "辛几何"
+  - "Painlevé方程"
+  - "量子Fisher信息"
+  - "相变几何"
+---
 # 信息几何与统计力学深度联系
 ## Information Geometry and Statistical Mechanics: Deep Connections
 

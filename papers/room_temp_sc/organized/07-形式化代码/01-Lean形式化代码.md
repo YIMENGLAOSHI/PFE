@@ -52,8 +52,7 @@ section MaterialStructure
 inductive Dimension
   | oneD
   | twoD  
-  | threeD
-  deriving Repr, BEq
+  | threeD  deriving Repr, BEq
 
 def Dimension.toNat : Dimension → Nat
   | oneD => 1
@@ -71,8 +70,7 @@ inductive CrystalStructure
   | Hexagonal
   | Trigonal
   | Monoclinic
-  | Triclinic
-  deriving Repr, BEq
+  | Triclinic  deriving Repr, BEq
 
 /-- 费米面结构 -/
 structure FermiSurface where
@@ -121,8 +119,7 @@ inductive BosonMode
   | Phonon (frequency : ℝ) (coupling : ℝ)
   | Exciton (binding_energy : Energy) (coupling : ℝ)
   | Plasmon (frequency : ℝ) (coupling : ℝ)
-  | Magnon (exchange : ℝ)
-  deriving Repr, BEq
+  | Magnon (exchange : ℝ)  deriving Repr, BEq
 
 /-- 配对对称性 -/
 inductive PairingSymmetry
@@ -134,16 +131,14 @@ inductive PairingSymmetry
   | d_xy
   | d_z2
   | f_wave      -- f波 (L=3)
-  | Hybrid (components : List (PairingSymmetry × ℝ))  -- 混合对称性
-  deriving Repr, BEq
+  | Hybrid (components : List (PairingSymmetry × ℝ))  -- 混合对称性  deriving Repr, BEq
 
 /-- 配对机制类型 -/
 inductive PairingMechanism
   | BCS (phonon : BosonMode.Phonon)
   | Excitonic (exciton : BosonMode.Exciton)
   | Plasmonic (plasmon : BosonMode.Plasmon)
-  | Hybrid (channels : List (PairingMechanism × ℝ))
-  deriving Repr, BEq
+  | Hybrid (channels : List (PairingMechanism × ℝ))  deriving Repr, BEq
 
 /-- 耦合强度阈值 -/
 def critical_coupling_threshold : ℝ := 0.3
@@ -153,8 +148,7 @@ def coupling_strength : PairingMechanism → ℝ
   | PairingMechanism.BCS (BosonMode.Phonon _ g) => g
   | PairingMechanism.Excitonic (BosonMode.Exciton _ g) => g
   | PairingMechanism.Plasmonic (BosonMode.Plasmon _ g) => g
-  | PairingMechanism.Hybrid channels => 
-      channels.foldl (λ acc (ch, w) => acc + w * coupling_strength ch) 0
+  | PairingMechanism.Hybrid channels =>       channels.foldl (λ acc (ch, w) => acc + w * coupling_strength ch) 0
 
 end PairingMechanisms
 
@@ -193,17 +187,10 @@ def pairing_to_critical_temperature
     (pairing : PairingMechanism) 
     (params : MicroscopicParameters) : Temperature :=
   match pairing with
-  | PairingMechanism.BCS (BosonMode.Phonon ω_D g) =>
-      let debye_temp := ℏ * ω_D / k_B
-      let N0 := params.fermi_surface.density_of_states
-      bcs_critical_temp debye_temp (N0 * g)
-  | PairingMechanism.Excitonic (BosonMode.Exciton E_b g) =>
-      let E_F := 1.0  -- 简化: 假设 E_F = 1 eV
-      excitonic_critical_temp E_b E_F
-  | PairingMechanism.Plasmonic (BosonMode.Plasmon ω_p g) =>
-      plasmon_critical_temp ω_p
-  | PairingMechanism.Hybrid chs =>
-      hybrid_critical_temp chs params
+  | PairingMechanism.BCS (BosonMode.Phonon ω_D g) =>      let debye_temp := ℏ * ω_D / k_B      let N0 := params.fermi_surface.density_of_states      bcs_critical_temp debye_temp (N0 * g)
+  | PairingMechanism.Excitonic (BosonMode.Exciton E_b g) =>      let E_F := 1.0  -- 简化: 假设 E_F = 1 eV      excitonic_critical_temp E_b E_F
+  | PairingMechanism.Plasmonic (BosonMode.Plasmon ω_p g) =>      plasmon_critical_temp ω_p
+  | PairingMechanism.Hybrid chs =>      hybrid_critical_temp chs params
 
 end CriticalTemperature
 
@@ -293,26 +280,13 @@ lemma pairing_temperature_mapping_continuous
     pairing_to_critical_temperature pairing params) := by
   
   cases pairing with
-  | BCS phonon => 
-      -- BCS公式的连续性
-      simp [pairing_to_critical_temperature, bcs_critical_temp]
-      admit  -- 连续性证明细节
+  | BCS phonon =>       -- BCS公式的连续性      simp [pairing_to_critical_temperature, bcs_critical_temp]      admit  -- 连续性证明细节
       
-  | Excitonic exciton =>
-      -- 激子配对公式的连续性
-      simp [pairing_to_critical_temperature, excitonic_critical_temp]
-      admit  -- 连续性证明细节
+  | Excitonic exciton =>      -- 激子配对公式的连续性      simp [pairing_to_critical_temperature, excitonic_critical_temp]      admit  -- 连续性证明细节
       
-  | Plasmonic plasmon =>
-      -- 等离子体激元配对公式的连续性
-      simp [pairing_to_critical_temperature, plasmon_critical_temp]
-      admit  -- 连续性证明细节
+  | Plasmonic plasmon =>      -- 等离子体激元配对公式的连续性      simp [pairing_to_critical_temperature, plasmon_critical_temp]      admit  -- 连续性证明细节
       
-  | Hybrid hybrid =>
-      -- 混合配对: 各分量连续的线性组合
-      simp [pairing_to_critical_temperature, hybrid_critical_temp]
-      admit  -- 混合配对连续性
-      sorry
+  | Hybrid hybrid =>      -- 混合配对: 各分量连续的线性组合      simp [pairing_to_critical_temperature, hybrid_critical_temp]      admit  -- 混合配对连续性      sorry
 
 /-- 存在性引理: 参数空间中存在 Tc > 300K 的点 -/
 lemma existence_of_high_tc_point :
@@ -335,8 +309,7 @@ inductive RGFixedPoint
   | Magnetic
   | ChargeDensityWave
   | FermiLiquid
-  | NonFermiLiquid
-  deriving Repr, BEq
+  | NonFermiLiquid  deriving Repr, BEq
 
 /-- RG流分析结果 -/
 def renormalization_group_flow (mat : Material) : RGFixedPoint :=
@@ -430,8 +403,7 @@ inductive ExclusionCondition
   | ExtremeDisorder        -- 平均自由程 < 相干长度
   | ExtremelyLowDimension  -- d = 1
   | MagneticOrdering       -- 强磁有序竞争
-  | StructuralInstability  -- 结构相变
-  deriving Repr, BEq
+  | StructuralInstability  -- 结构相变  deriving Repr, BEq
 
 /-- 理论适用域 -/
 structure DomainOfValidity where

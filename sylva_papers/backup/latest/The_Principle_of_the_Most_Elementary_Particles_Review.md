@@ -1,3 +1,15 @@
+---
+title: "The Principle of the Most Elementary Particles（最基本粒子原理）"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "摘要"
+  - "核心假设"
+  - "假设一：基本粒子的定义"
+  - "假设二：粒子与李群对应"
+---
 # The Principle of the Most Elementary Particles（最基本粒子原理）
 
 **作者**: 蔡孝天 (Cai Xiaotian)  

@@ -1,3 +1,17 @@
+---
+title: "NP完全问题的描述复杂度谱"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "NP完全问题"
+  - "描述复杂度"
+  - "谱带结构"
+  - "Cook-Levin定理"
+  - "归约复杂度"
+  - "谱间隙"
+---
 # NP完全问题的描述复杂度谱
 
 ## The Description Complexity Spectrum of NP-Complete Problems

@@ -1,3 +1,17 @@
+---
+title: "计算熵间隙谱定理与复杂性层级的算子理论框架"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "描述复杂度算子"
+  - "谱理论"
+  - "熵间隙"
+  - "复杂性层级"
+  - "紧算子"
+  - "谱间隙假设"
+---
 # 计算熵间隙谱定理与复杂性层级的算子理论框架
 
 **The Spectral Theorem of Computational Entropy Gap and Operator-Theoretic Framework for Complexity Hierarchies**

@@ -29,13 +29,7 @@ theorem rho_c_friedmann_relation_provable :
 
 ```lean4
 theorem rho_c_friedmann_relation_approx :
-    |rho_c - 3 * H0^2 / (8 * Real.pi * G)| / rho_c < 0.01 := by
-  rw [rho_c, H0, G]
-  have hpi : 3.1415 < Real.pi ∧ Real.pi < 3.1416 := ⟨Real.pi_gt_31415, Real.pi_lt_31416⟩
-  simp only [abs]
-  -- 数值验证: |8.5e-27 - 8.52e-27|/8.5e-27 ≈ 0.24% < 1%
-  norm_num [hpi]
-```
+    |rho_c - 3 * H0^2 / (8 * Real.pi * G)\| / rho_c < 0.01 := by  rw [rho_c, H0, G]  have hpi : 3.1415 < Real.pi ∧ Real.pi < 3.1416 := ⟨Real.pi_gt_31415, Real.pi_lt_31416⟩  simp only [abs]  -- 数值验证: \|8.5e-27 - 8.52e-27\|/8.5e-27 ≈ 0.24% < 1%  norm_num [hpi]```
 
 **基础设施需求**: 高精度实数运算 — 已在 Mathlib 中完备。
 
@@ -143,29 +137,11 @@ theorem fib_growth_rate_binet (n : ℕ) :
     Nat.fib n = (φ^n - ψ^n) / Real.sqrt 5 := by
   -- 标准 Binet 公式证明 (归纳法)
   induction n using Nat.strongRecOn with
-  | ind n ih =>
-    cases n with
+  | ind n ih =>    cases n with
     | zero => simp [Nat.fib_zero]; field_simp; ring_nf; norm_num
-    | succ n =>
-      cases n with
+    | succ n =>      cases n with
       | zero => simp [Nat.fib_one]; field_simp; ring_nf; norm_num
-      | succ n =>
-        have h1 := ih (n+1) (by omega)
-        have h2 := ih n (by omega)
-        simp [Nat.fib_add_two, h1, h2]
-        field_simp
-        ring_nf
-        have hphi : φ^2 = φ + 1 := by
-          rw [show φ = (1 + Real.sqrt 5) / 2 by rfl]
-          have h1 : Real.sqrt 5 ^ 2 = 5 := Real.sq_sqrt (by norm_num)
-          field_simp; ring_nf; rw [h1]; ring
-        have hpsi : ψ^2 = ψ + 1 := by
-          rw [show ψ = (1 - Real.sqrt 5) / 2 by rfl]
-          have h1 : Real.sqrt 5 ^ 2 = 5 := Real.sq_sqrt (by norm_num)
-          field_simp; ring_nf; rw [h1]; ring
-        simp [pow_succ, hphi, hpsi]
-        ring
-```
+      | succ n =>        have h1 := ih (n+1) (by omega)        have h2 := ih n (by omega)        simp [Nat.fib_add_two, h1, h2]        field_simp        ring_nf        have hphi : φ^2 = φ + 1 := by          rw [show φ = (1 + Real.sqrt 5) / 2 by rfl]          have h1 : Real.sqrt 5 ^ 2 = 5 := Real.sq_sqrt (by norm_num)          field_simp; ring_nf; rw [h1]; ring        have hpsi : ψ^2 = ψ + 1 := by          rw [show ψ = (1 - Real.sqrt 5) / 2 by rfl]          have h1 : Real.sqrt 5 ^ 2 = 5 := Real.sq_sqrt (by norm_num)          field_simp; ring_nf; rw [h1]; ring        simp [pow_succ, hphi, hpsi]        ring```
 
 **基础设施**: `Nat.fib` 和 `Real.sqrt` — 全部在 Mathlib 中。
 

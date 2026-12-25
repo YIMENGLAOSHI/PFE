@@ -238,7 +238,7 @@
 | 模块 | 技术债 | 优先级 | 状态 |
 |------|--------|--------|------|
 | **Complexity.lean** | `entropyGap : ℝ := 0` 骨架占位，需改为参数化ℕ定义 | 🔴 高 | 待修复 |
-| **Complexity.lean** | `ClassP = {L | True}` 骨架定义 | 🔴 高 | 待修复 |
+| **Complexity.lean** | `ClassP = {L \| True}` 骨架定义 | 🔴 高 | 待修复 |
 | **CP004.lean** | `EntropyGap` vs `entropyGap` 命名冲突 | 🔴 高 | 待统一 |
 | **RiemannHypothesis.lean** | `hardyZ` vs `zetaHardyZ` 命名冲突 | 🟡 中 | 待统一 |
 | **ZetaVerifier.lean** | `xi` 简化占位定义 | 🟡 中 | 待完善 |

@@ -1,3 +1,15 @@
+---
+title: "Sʏʟᴠᴀ 杂志最终交付报告"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "交付包信息"
+  - "文件清单"
+  - "A. 设计系统文档"
+  - "B. 说明文档"
+---
 # Sʏʟᴠᴀ 杂志最终交付报告
 ## Sylva Magazine Final Delivery Report
 

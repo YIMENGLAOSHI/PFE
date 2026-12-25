@@ -101,8 +101,7 @@ partial def evalNode ...
    def evalNode (fuel : ℕ) (C : BooleanCircuit) ... : Bool :=
      match fuel with
      | 0 => false
-     | fuel+1 => ...
-   ```
+     | fuel+1 => ...   ```
 
 2. **分离拓扑排序**：将电路显式转换为线性求值序列，使用结构递归。
 

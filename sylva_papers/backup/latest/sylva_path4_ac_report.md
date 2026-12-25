@@ -49,18 +49,7 @@ def evalNode (C : BooleanCircuit) (state : CircuitState) (idx : ℕ) : Bool :=
     ...
     else
       match h_eq : C.nodes.get ⟨idx, h⟩ with
-      | CircuitNode.gate gt l r =>
-          have hl : l < idx := by
-            rcases C.hwf.gate_spec idx (by omega) h with ⟨gt', l', r', h_eq', hl', hr'⟩
-            rw [h_eq] at h_eq'
-            injection h_eq' with _ hl'' _
-            rw [← hl''] at hl'
-            exact hl'
-          have hr : r < idx := by ...
-          evalGate gt (evalNode C state l) (evalNode C state r)
-  else false
-termination_by idx
-```
+      \| CircuitNode.gate gt l r =>          have hl : l < idx := by            rcases C.hwf.gate_spec idx (by omega) h with ⟨gt', l', r', h_eq', hl', hr'⟩            rw [h_eq] at h_eq'            injection h_eq' with _ hl'' _            rw [← hl''] at hl'            exact hl'          have hr : r < idx := by ...          evalGate gt (evalNode C state l) (evalNode C state r)  else falsetermination_by idx```
 
 Lean 能够识别递归调用 `evalNode C state l` 的参数 `l` 严格小于 `idx`，从而接受该定义为合法的可计算函数。
 
@@ -193,7 +182,7 @@ Mathlib 中 `Nat.sSup` 对无上界集合返回 0，因此原有的“NP 类别�
 | `encodingLength` | `TM → ℕ` | 程序的描述长度 |
 | `universal_TM_exists` | `∃ U, ∀ tm x, ∃ enc, eval U (enc ++ x) = eval tm x` | 通用图灵机存在 |
 | `valid_encoding` | `Function.Injective eval` | 不同 TM 产生不同语义 |
-| `padding_possible` | `∀ L p, L ∈ ClassP → {x | x ++ p ∈ L} ∈ ClassP` | P 在 padding 下封闭 |
+| `padding_possible` | `∀ L p, L ∈ ClassP → {x \| x ++ p ∈ L} ∈ ClassP` | P 在 padding 下封闭 |
 
 ### 3.2 核心辅助定义
 

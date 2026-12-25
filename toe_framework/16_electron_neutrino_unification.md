@@ -1,3 +1,17 @@
+---
+title: "电子内禀参数的计算与中微子问题的解决"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "因果网络"
+  - "层化空间"
+  - "电荷涌现"
+  - "中微子质量"
+  - "跷跷板机制"
+  - "PMNS矩阵"
+---
 # 电子内禀参数的计算与中微子问题的解决
 
 ## Electron Intrinsic Parameters and the Neutrino Problem

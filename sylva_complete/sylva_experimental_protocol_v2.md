@@ -91,7 +91,7 @@ The validation framework spans four pillars:
 | Criterion | Method | Acceptance Threshold |
 |-----------|--------|-------------------|
 | Sequence convergence rate | Python/NumPy simulation | Observed bound ≤ theoretical bound for n ≤ 50 |
-| Asymptotic agreement | Ratio test | limₙ→∞ |aₙ₊₁/aₙ| matches theory |
+| Asymptotic agreement | Ratio test | limₙ→∞ \|aₙ₊₁/aₙ\| matches theory |
 | Finite truncation error | Backward error analysis | Error < 10⁻¹² for n = 30 |
 
 **Test Generation Strategy**:

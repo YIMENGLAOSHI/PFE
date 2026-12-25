@@ -1,3 +1,15 @@
+---
+title: "SYLVA 七层综合论：为什么是 7"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "摘要"
+  - "第一章：为什么是 7 —— 涌现的临界点"
+  - "1 完备性的基本不等式"
+  - "2 为什么是 3 个维度？"
+---
 # SYLVA 七层综合论：为什么是 7
 
 **The Sylva 7-Layer Synthesis: On the Necessity of Seven**

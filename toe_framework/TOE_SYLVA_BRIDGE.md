@@ -198,8 +198,7 @@ structure RGFixedPoint (d : SpacetimeDim) where
 inductive OperatorClass where
   | relevant
   | irrelevant
-  | marginal
-```
+  | marginal```
 
 ### 4.2 TOE 深化对应
 
@@ -309,8 +308,7 @@ def GF3 (n : ℕ) : ℕ := match n with
   | 0 => 0
   | 1 => 1
   | 2 => 1
-  | n + 3 => GF3 n + GF3 (n + 1) + GF3 (n + 2)
-```
+  | n + 3 => GF3 n + GF3 (n + 1) + GF3 (n + 2)```
 
 ### 6.2 TOE-37-DEEP 对应
 
@@ -360,8 +358,7 @@ inductive FundamentalConstant
   | y_e | y_mu | y_tau
   | y_u | y_d | y_c | y_s | y_t | y_b
   | theta_CKM_12 | theta_CKM_23 | theta_CKM_13 | delta_CKM
-  | theta_PMNS_12 | theta_PMNS_23 | theta_PMNS_13 | delta_PMNS
-  deriving Repr, BEq
+  | theta_PMNS_12 | theta_PMNS_23 | theta_PMNS_13 | delta_PMNS  deriving Repr, BEq
 
 -- 常数域 = 有理数域添加常数
 def ConstantField : Type := ℚ 

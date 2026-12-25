@@ -111,8 +111,7 @@ $$
 **步骤 2：信息量计算**
 
 $$
-|\pi_C| = s \cdot O(1) + s \cdot O(\log s) + O(n) = O(s \log s)
-$$
+\|\pi_C\| = s \cdot O(1) + s \cdot O(\log s) + O(n) = O(s \log s)$$
 
 **步骤 3：可解码性**
 

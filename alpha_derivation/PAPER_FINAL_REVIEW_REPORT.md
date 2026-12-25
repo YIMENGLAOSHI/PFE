@@ -1,3 +1,15 @@
+---
+title: "Paper_Final.md — Physical Review D 格式审查报告"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "总体评估"
+  - "详细审查结果"
+  - "标题与作者信息 ✅"
+  - "摘要 ✅"
+---
 # Paper_Final.md — Physical Review D 格式审查报告
 
 **审查日期**: 2026-06-17  

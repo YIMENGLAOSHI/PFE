@@ -270,7 +270,7 @@ Amputated:  █ 1 (0.5%)
 | `Sha` | `Type` | 186 | Tate-Shafarevich group Ш(E/Q) | ✅ Simplified |
 | `Sha_finite` | `Prop` | 197 | Sha is finite | ✅ Complete |
 | `Sha_order` | `ℕ` | 210 | Order of Sha | ✅ Simplified |
-| `Sha_order_square` | `Prop` | 217 | |Sha| is a perfect square | ✅ Complete |
+| `Sha_order_square` | `Prop` | 217 | \|Sha\| is a perfect square | ✅ Complete |
 
 ### 5.5 Regulator
 
@@ -332,7 +332,7 @@ Amputated:  █ 1 (0.5%)
 | `phi_fractal_matrix` | `Matrix (Fin n) (Fin n) ℝ` | 716 | φ-fractal height matrix | ✅ Complete |
 | `Regulator_phi_decomposition` | `ℕ × ℝ` | 724 | Reg = φ^k × Ψ | ✅ Complete |
 | `Regulator_fractal_dim` | `ℝ` | 732 | log(Reg)/log(φ) | ✅ Complete |
-| `Phi_BSD` | `ℝ` | 741 | L* × |tors|² / |Sha| | ✅ Complete |
+| `Phi_BSD` | `ℝ` | 741 | L* × \|tors\|² / \|Sha\| | ✅ Complete |
 | `Phi_reg` | `ℝ` | 745 | Reg / φ^(r(r+1)/2) | ✅ Complete |
 | `Phi_per` | `ℝ` | 749 | Ω_E × φ / π | ✅ Complete |
 | `Sylva_emergence_equation` | `Prop` | 753 | Φ_BSD = φ·Φ_reg + Φ_per | ⚠️ Sorry |
@@ -356,7 +356,7 @@ Amputated:  █ 1 (0.5%)
 | `weak_bsd_trivial` | `rank = analytic_rank` | 875 | Trivial proof | ✅ Complete |
 | `Sha_finite_iff` | `Sha_finite ↔ Finite Sha` | 880 | Equivalence | ✅ Complete |
 | `Sha_always_finite` | `Sha_finite E` | 885 | Always finite (Unit) | ✅ Complete |
-| `Sha_order_is_square` | `Sha_order_square` | 892 | |Sha| = k² | ✅ Complete |
+| `Sha_order_is_square` | `Sha_order_square` | 892 | \|Sha\| = k² | ✅ Complete |
 | `Tamagawa_product_ge_one` | `Tamagawa_product ≥ 1` | 898 | Product lower bound | ✅ Complete |
 | `rank_nonneg` | `rank ≥ 0` | 903 | Rank non-negative | ✅ Complete |
 | `bsd_emergence_symmetric` | `IFF symmetry` | 908 | Symmetry property | ✅ Complete |

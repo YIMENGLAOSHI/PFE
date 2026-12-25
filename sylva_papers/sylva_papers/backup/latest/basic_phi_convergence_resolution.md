@@ -13,8 +13,7 @@ Basic.lean 文件中的 `phi_continued_fraction_converges` 定理证明**已经�
 ### 定理声明
 ```lean
 theorem phi_continued_fraction_converges (n : Nat) :
-  |(phi_continued_fraction n : ℝ) - φ| < 1 / φ ^ n
-```
+  \|(phi_continued_fraction n : ℝ) - φ\| < 1 / φ ^ n```
 
 ### 数学含义
 该定理证明：φ的连分数逼近序列 `phi_continued_fraction n` 以指数速度 `O(φ^(-n))` 收敛到黄金比例 φ。
@@ -27,8 +26,7 @@ theorem phi_continued_fraction_converges (n : Nat) :
 noncomputable def phi_continued_fraction (n : Nat) : ℝ :=
   match n with
   | 0 => 1
-  | n + 1 => 1 + 1 / phi_continued_fraction n
-```
+  | n + 1 => 1 + 1 / phi_continued_fraction n```
 
 这是一个递归定义的有限连分数 `[1; 1, 1, ..., 1]`（n+1 个1）。
 
@@ -79,8 +77,7 @@ phi_continued_fraction (n+1) = 1 + 1 / phi_continued_fraction n
 
 #### 步骤 4: 应用归纳假设
 ```lean
-|c_n - φ| / (c_n · φ) < (1/φ^n) / (c_n · φ)
-```
+\|c_n - φ\| / (c_n · φ) < (1/φ^n) / (c_n · φ)```
 
 #### 步骤 5: 分母下界
 利用 `c_n ≥ 1` (引理 `phi_continued_fraction_ge_one`):

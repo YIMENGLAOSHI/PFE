@@ -1,3 +1,17 @@
+---
+title: "电磁-引力统一框架：质量与电荷的因果网络涌现理论"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "电磁-引力统一"
+  - "因果网络"
+  - "涌现理论"
+  - "质量涌现"
+  - "电荷涌现"
+  - "层化空间"
+---
 # 电磁-引力统一框架：质量与电荷的因果网络涌现理论
 
 **作者**: Sylva Framework Development Team  

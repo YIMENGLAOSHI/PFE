@@ -1,3 +1,16 @@
+---
+title: "P=NP时的熵坍塌分析"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "P vs NP问题"
+  - "描述复杂度"
+  - "计算熵"
+  - "层级坍塌"
+  - "相变现象"
+---
 # P=NP时的熵坍塌分析
 
 ## 摘要

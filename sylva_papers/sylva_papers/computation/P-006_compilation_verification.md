@@ -1,3 +1,17 @@
+---
+title: "Sylva七层架构的形式化验证：编译状态与证明完整性分析"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "Lean 4"
+  - "形式化验证"
+  - "定理证明"
+  - "编译状态"
+  - "截肢降级"
+  - "Sylva架构"
+---
 :
 # Sylva七层架构的形式化验证：编译状态与证明完整性分析
 

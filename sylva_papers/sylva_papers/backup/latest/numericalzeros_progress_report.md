@@ -59,7 +59,7 @@ Filled 14 sorry proofs in `/root/.openclaw/workspace/sylva_formalization/SylvaFo
 
 ## External Numerical Verification Data
 
-| Zero | Value | |ζ| bound | Verified Precision |
+| Zero | Value | \|ζ\| bound | Verified Precision |
 |------|-------|----------|-------------------|
 | γ₁ | 14.1347251417... | < 10⁻¹² | 50+ digits |
 | γ₂ | 21.0220396387... | < 10⁻¹³ | 50+ digits |

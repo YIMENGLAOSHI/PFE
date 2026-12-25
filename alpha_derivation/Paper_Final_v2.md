@@ -3,8 +3,16 @@ title: "Emergent Fine-Structure Constant from Causal Network Dynamics: A Topolog
 author: "SYLVA Research Group"
 affiliation: "TOE-SYLVA Project"
 date: "2026-06-17"
+version: "v1.0"
+keywords:
+  - "fine-structure constant"
+  - "causal networks"
+  - "emergence"
+  - "topological field theory"
+  - "Chern-Simons invariant"
+  - "graph theory"
+  - "quantum gravity"
 ---
-
 # Abstract
 
 > **Evidence-status correction (2026-10-27):** This is a historical draft. The earlier generic 5–6% agreement claim and the identification with $n_{CS}=137$ are not established results; see the repository README and `verify_simulation_results.py` for the current audit scope.

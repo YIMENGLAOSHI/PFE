@@ -1,3 +1,15 @@
+---
+title: "精细结构常数 α 的因果网络涌现推导：最终报告"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "摘要"
+  - "核心假设"
+  - "主要发现"
+  - "关键方程"
+---
 # 精细结构常数 α 的因果网络涌现推导：最终报告
 
 **项目代号**: Alpha Derivation via Causal Network Emergence  

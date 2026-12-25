@@ -1,3 +1,19 @@
+---
+title: "32. 可积系统与孤子：无穷维对称性的数学结构"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "可积系统"
+  - "KdV方程"
+  - "Lax对"
+  - "逆散射"
+  - "tau函数"
+  - "Plücker坐标"
+  - "无穷维对称性"
+  - "CNF层化网络"
+---
 # 32. 可积系统与孤子：无穷维对称性的数学结构
 
 ## Integrable Systems and Solitons: The Mathematical Structure of Infinite-Dimensional Symmetries

@@ -1,3 +1,15 @@
+---
+title: "预印本平台批量链接"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "arXiv RSS Feed"
+  - "arXiv API 批量查询示例"
+  - "1 API 基础 URL"
+  - "2 按分类批量查询"
+---
 # 预印本平台批量链接
 # arXiv / HAL / ChinaXiv / OSF — RSS/API/批量检索
 

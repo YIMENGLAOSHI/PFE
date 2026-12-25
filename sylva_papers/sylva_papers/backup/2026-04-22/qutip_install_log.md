@@ -101,10 +101,7 @@ building 'qutip.core.data.csr' extension
 aarch64-linux-gnu-g++ -fno-strict-overflow ... -I/usr/include/python3.13 -c qutip/core/data/csr.cpp -o ...
 qutip/core/data/csr.cpp:49:10: fatal error: Python.h: No such file or directory
    49 | #include "Python.h"
-      |          ^~~~~~~~~~
-compilation terminated.
-error: command '/usr/bin/aarch64-linux-gnu-g++' failed with exit code 1
-```
+      |          ^~~~~~~~~~compilation terminated.error: command '/usr/bin/aarch64-linux-gnu-g++' failed with exit code 1```
 
 **根本原因确认**: 
 - ✅ C++ 编译器 (g++) 可用

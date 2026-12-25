@@ -183,9 +183,7 @@ partial def fftCore (n : ℕ) (hn : n > 0) (isPowerOfTwo : ∃ k, n = 2^k)
     (x : Vector ℂ n) : Vector ℂ n := 
   match n with
   | 1 => x
-  | n' + 1 => 
-    -- 分治实现
-    sorry
+  | n' + 1 =>     -- 分治实现    sorry
 
 -- 或者使用不可计算声明但提供计算替代
 noncomputable def fftCore_spec (n : ℕ) (x : Fin n → ℂ) : Fin n → ℂ :=

@@ -1422,8 +1422,7 @@ inductive BoolFormula
   | var (n : ℕ)          -- 变量
   | not (φ : BoolFormula)
   | and (φ₁ φ₂ : BoolFormula)
-  | or (φ₁ φ₂ : BoolFormula)
-  deriving DecidableEq
+  | or (φ₁ φ₂ : BoolFormula)  deriving DecidableEq
 
 /-- 可满足性 -/
 def isSatisfiable (φ : BoolFormula) : Prop :=

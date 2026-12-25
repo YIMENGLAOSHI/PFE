@@ -1,3 +1,18 @@
+---
+title: "信息几何与统计力学：从经典到量化的统一理论框架"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "信息几何"
+  - "统计力学"
+  - "Fisher度规"
+  - "量子信息"
+  - "对偶平坦性"
+  - "熵产生"
+  - "层化网络"
+---
 # 信息几何与统计力学：从经典到量化的统一理论框架
 
 ## Information Geometry and Statistical Mechanics: A Unified Theoretical Framework from Classical to Quantum

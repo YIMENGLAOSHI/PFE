@@ -1,3 +1,19 @@
+---
+title: "千禧年难题：黎曼假设（Riemann Hypothesis）— SYLVA学术完整研究档案"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "黎曼假设"
+  - "黎曼 zeta 函数"
+  - "临界线"
+  - "Berry–Keating 纲领"
+  - "量子混沌"
+  - "随机矩阵理论"
+  - "Hilbert–Pólya 猜想"
+  - "形式化验证"
+---
 # 千禧年难题：黎曼假设（Riemann Hypothesis）— SYLVA学术完整研究档案
 
 > **状态：未解决**（1859 年提出，至今 167 年）

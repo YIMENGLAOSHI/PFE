@@ -1,3 +1,19 @@
+---
+title: "量子计算与量子信息 (Quantum Computation and Quantum Information)"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "量子计算 (Quantum Computation)"
+  - "量子信息 (Quantum Information)"
+  - "量子纠错 (Quantum Error Correction)"
+  - "Shor算法"
+  - "Grover算法"
+  - "量子纠缠 (Quantum Entanglement)"
+  - "量子隐形传态 (Quantum Teleportation)"
+  - "表面码 (Surface Code)"
+---
 # 量子计算与量子信息 (Quantum Computation and Quantum Information)
 
 > **文档编号**: [[doc:41]]  
@@ -198,10 +214,8 @@ $$|\psi_m\rangle = U_m U_{m-1} \cdots U_1 |\psi_0\rangle \tag{1.20}$$
 **示例：贝尔态制备电路**
 
 ```
-|0⟩ ───[H]───■───  →  |Φ⁺⟩
-              │
-|0⟩ ─────────⊕───  →  |Φ⁺⟩
-```
+|0⟩ ───[H]───■───  →  |Φ⁺⟩              │
+\|0⟩ ─────────⊕───  →  \|Φ⁺⟩```
 
 #### 定理 1.3.3 [量子并行性原理]
 
@@ -320,14 +334,10 @@ $a^r - 1 = (a^{r/2} - 1)(a^{r/2} + 1) \equiv 0 \pmod{N}$。因 $a^{r/2} \not\equ
 QPE电路使用控制-$U^{2^k}$ 门和逆QFT：
 
 ```
-|0⟩ ─[H]─■──────────────[QFT†]─── φ₁
-          │
-|0⟩ ─[H]─┼────■─────────[QFT†]─── φ₂
-          │    │
-|0⟩ ─[H]─┼────┼────■────[QFT†]─── φₙ
-          │    │    │
-|u⟩ ─────U¹──U²──U⁴──...──|u⟩
-```
+|0⟩ ─[H]─■──────────────[QFT†]─── φ₁          │
+|0⟩ ─[H]─┼────■─────────[QFT†]─── φ₂          │    │
+|0⟩ ─[H]─┼────┼────■────[QFT†]─── φₙ          │    │    │
+\|u⟩ ─────U¹──U²──U⁴──...──\|u⟩```
 
 **步骤4：将周期寻找转化为相位估计**
 
@@ -721,9 +731,7 @@ $$|\Psi_0\rangle = |\psi\rangle_C \otimes |\Phi^+\rangle_{AB} = (\alpha|0\rangle
 展开初始态到Bell基：
 
 $$\begin{aligned}
-|\Psi_0\rangle &= \frac{1}{2}\Big[|\Phi^+\rangle_{CA}(\alpha|0\rangle_B + \beta|1\rangle_B) + |\Phi^-\rangle_{CA}(\alpha|0\rangle_B - \beta|1\rangle_B) \\
-&\quad + |\Psi^+\rangle_{CA}(\beta|0\rangle_B + \alpha|1\rangle_B) + |\Psi^-\rangle_{CA}(-\beta|0\rangle_B + \alpha|1\rangle_B)\Big]
-\end{aligned}$$
+\|\Psi_0\rangle &= \frac{1}{2}\Big[\|\Phi^+\rangle_{CA}(\alpha\|0\rangle_B + \beta\|1\rangle_B) + \|\Phi^-\rangle_{CA}(\alpha\|0\rangle_B - \beta|1\rangle_B) \\&\quad + \|\Psi^+\rangle_{CA}(\beta\|0\rangle_B + \alpha|1\rangle_B) + \|\Psi^-\rangle_{CA}(-\beta\|0\rangle_B + \alpha|1\rangle_B)\Big]\end{aligned}$$
 
 Alice的测量使系统坍缩到四项之一，Bob的态相应为 $|\psi\rangle$ 或其Pauli变体。纠正后Bob恢复 $|\psi\rangle$。$\square$
 

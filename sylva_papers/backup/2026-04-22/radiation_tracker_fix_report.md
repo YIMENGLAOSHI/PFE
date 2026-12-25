@@ -29,8 +29,7 @@ inductive ImpactType
   | EntropyFlow
   | DependencyBinding
   | InterfaceContract
-  | GravitationalPull
-  deriving Inhabited, BEq, Repr
+  | GravitationalPull  deriving Inhabited, BEq, Repr
 
 /-- 跨层影响记录 -/
 structure CrossLayerImpact where

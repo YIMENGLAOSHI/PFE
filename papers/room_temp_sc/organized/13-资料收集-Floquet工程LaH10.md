@@ -1,3 +1,15 @@
+---
+title: "资料收集：Floquet工程超导体 — LaH₁₀ 激光驱动Tc提升"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "核心方法"
+  - "关键结果"
+  - "物理机制"
+  - "Eliashberg谱函数变化"
+---
 # 资料收集：Floquet工程超导体 — LaH₁₀ 激光驱动Tc提升
 
 > 收集日期：2026-06-04

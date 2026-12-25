@@ -168,7 +168,7 @@ $$\Delta S(n, \alpha_c^{(k)}) \sim n^{\nu}$$
 | 熵 | $S = -\frac{\partial F}{\partial T}$ | 熵间隙 | $\Delta S(n, \alpha)$ |
 | 比热 | $C = T\frac{\partial S}{\partial T}$ | 复杂度敏感度 | $\mathcal{C}(\alpha) = \alpha\frac{\partial \mathcal{K}}{\partial \alpha}$ |
 | 序参量 | $m = \langle\sigma\rangle$ | 可满足性概率 | $P_{\text{sat}}(\alpha) = \mathbb{P}_\alpha(\text{satisfiable})$ |
-| 关联长度 | $\xi \sim |T-T_c|^{-\nu}$ | 求解难度尺度 | $\xi_{\text{alg}} \sim |\alpha - \alpha_c|^{-\nu_{\text{alg}}}$ |
+| 关联长度 | $\xi \sim \vert T-T_c\vert ^{-\nu}$ | 求解难度尺度 | $\xi_{\text{alg}} \sim \vert \alpha - \alpha_c\vert ^{-\nu_{\text{alg}}}$ |
 
 ---
 

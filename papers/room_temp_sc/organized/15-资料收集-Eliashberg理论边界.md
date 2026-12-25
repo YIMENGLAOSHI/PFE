@@ -1,3 +1,15 @@
+---
+title: "资料收集：Eliashberg理论严格边界 — Kiessling et al. 2024"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "核心贡献"
+  - "关键公式"
+  - "与论文的关联"
+  - "直接填充内容"
+---
 # 资料收集：Eliashberg理论严格边界 — Kiessling et al. 2024
 
 > 收集日期：2026-06-04

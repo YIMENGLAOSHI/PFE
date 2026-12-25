@@ -87,7 +87,7 @@
 |------|-----------|---------|
 | 253 | `phi_cantor_dimension_approx : 1.4 < phi_cantor_dimension ∧ phi_cantor_dimension < 1.5 := by sorry` | Numerical approx |
 | 344 | `binet_formula (n : Nat) : (fibonacci n : ℝ) = (φ ^ n - phi_conjugate ^ n) / Real.sqrt 5 := by sorry` | Binet formula |
-| 382 | `phi_continued_fraction_converges (n : Nat) : |(phi_continued_fraction n : ℝ) - φ| < 1 / φ ^ n := by sorry` | Convergence |
+| 382 | `phi_continued_fraction_converges (n : Nat) : \|(phi_continued_fraction n : ℝ) - φ\| < 1 / φ ^ n := by sorry` | Convergence |
 
 ### 🟢 BSD.lean (1 sorry) - ACTIVE DEVELOPMENT
 **File:** `sylva_formalization/SylvaFormalization/BSD.lean`

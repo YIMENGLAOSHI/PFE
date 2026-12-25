@@ -1,3 +1,18 @@
+---
+title: "Sylva核心定理的Lean 4形式化证明"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "Lean 4"
+  - "形式化数学"
+  - "定理证明"
+  - "Navier-Stokes"
+  - "Cook-Levin"
+  - "BSD猜想"
+  - "黎曼假设"
+---
 :
 # Sylva核心定理的Lean 4形式化证明
 

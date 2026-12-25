@@ -25,7 +25,7 @@ For a Hodge class $[\omega] \in H^{p,p}(X) \cap H^{2p}(X, \mathbb{Q})$ on a comp
 | **S_SH** | $\frac{1}{\text{Vol}(X)} \int_X \omega \wedge *\omega \cdot \log\left(\frac{\omega \wedge *\omega}{\text{Vol}(X)}\right)$ | Shape entropy of the form |
 | **I_geom** | $\sum_{i,j} g^{i\bar{j}} g^{k\bar{l}} \omega_{ik} \overline{\omega_{jl}}$ | Geometric mutual information |
 | **χ_top** | $\sum_{q=0}^p (-1)^q \dim H^{p-q,q}(X)$ | Topological Euler characteristic |
-| **Q_BPS** | $\left|\int_X e^{-K} \wedge \omega\right|^2 / M^2$ | BPS charge ratio |
+| **Q_BPS** | $\left\vert \int_X e^{-K} \wedge \omega\right\vert ^2 / M^2$ | BPS charge ratio |
 
 ### Coefficients
 
@@ -157,10 +157,7 @@ where H_BPS = μ·Q + topological terms
 ```
 [ω] ∈ H^{p,p}(X) is algebraic
         ⟺
-|Ψ_ω⟩ is a stabilizer state in A₅₆₈
-        ⟺
-EI(|Ψ_ω⟩) achieves local maximum with rational coefficients
-```
+\|Ψ_ω⟩ is a stabilizer state in A₅₆₈        ⟺EI(\|Ψ_ω⟩) achieves local maximum with rational coefficients```
 
 ### 5.2 Proof Sketch via EI
 

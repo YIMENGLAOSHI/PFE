@@ -172,8 +172,8 @@ $$L^*(E,1) = \frac{|Ш| \cdot \phi^{r(r+1)/2} \cdot \Psi_{\text{reg}} \cdot \Ome
 | Regulator | φ^(r(r+1)/2) · Ψ_reg | 指数增长由φ控制 |
 | Period Ω_E | π/(φ^k · AGM) | AGM算法中的φ对称性 |
 | Tamagawa积 | ∏ c_p ≡ φ^m (mod φ²) | 模φ²的同余关系 |
-| Sha阶 | |Ш| = k²，k与φ^⌊log_φ k⌋相关 | 最近的φ-幂次 |
-| Torsion阶 | |tors| ≤ 16 < φ^7 | φ的界限约束 |
+| Sha阶 | \|Ш\| = k²，k与φ^⌊log_φ k⌋相关 | 最近的φ-幂次 |
+| Torsion阶 | \|tors\| ≤ 16 < φ^7 | φ的界限约束 |
 
 ### 4.3 递归涌现公式
 

@@ -1,3 +1,18 @@
+---
+title: "复杂系统与涌现理论 | Complex Systems and Emergence Theory"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "涌现理论 (Emergence Theory)"
+  - "复杂网络 (Complex Networks)"
+  - "重整化群 (Renormalization Group)"
+  - "相变 (Phase Transitions)"
+  - "同步 (Synchronization)"
+  - "有效场论 (Effective Field Theory)"
+  - "SYLVA层化架构"
+---
 # 复杂系统与涌现理论 | Complex Systems and Emergence Theory
 
 **文档编号**: TOE-45  
@@ -231,7 +246,7 @@ $$\dot{u} = A_c u + f(u, v), \quad \dot{v} = A_s v + g(u, v)$$
 | Saddle-node | $\dot{x} = \mu - x^2$ | $f_x = 0, f_{xx} \neq 0$ |
 | Transcritical | $\dot{x} = \mu x - x^2$ | $f_x = f_\mu = 0$ |
 | Pitchfork | $\dot{x} = \mu x - x^3$ | $f_{xxx} \neq 0$, 对称性 |
-| Hopf | $\dot{z} = (\mu + i\omega)z - |z|^2 z$ | $\text{Re}(\lambda) = 0$ |
+| Hopf | $\dot{z} = (\mu + i\omega)z - \vert z\vert ^2 z$ | $\text{Re}(\lambda) = 0$ |
 
 ### 3.4 混沌的度量
 

@@ -1,3 +1,15 @@
+---
+title: "资料收集：DMRG/Hubbard模型 — 铜基超导体d波配对最新进展"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "Hubbard模型全景综述"
+  - "核心结论"
+  - "相图中部"
+  - "DMRG最新进展：条纹相 vs d波超导"
+---
 # 资料收集：DMRG/Hubbard模型 — 铜基超导体d波配对最新进展
 
 > 收集日期：2026-06-04

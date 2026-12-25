@@ -1,3 +1,15 @@
+---
+title: "因果层化空间的微分几何理论"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "摘要"
+  - "层化流形的数学结构"
+  - "1 层化空间的定义"
+  - "2 Whitney条件与因果层化"
+---
 # 因果层化空间的微分几何理论
 
 ## Stratified Differential Geometry of Causal Spaces

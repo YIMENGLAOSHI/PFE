@@ -1,3 +1,17 @@
+---
+title: "因果层化空间的微分几何理论"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "层化空间"
+  - "Whitney条件"
+  - "拓扑障碍类"
+  - "陈-西蒙斯理论"
+  - "电荷量子化"
+  - "因果网络"
+---
 # 因果层化空间的微分几何理论
 
 **作者**: Sylva Framework Development Team  

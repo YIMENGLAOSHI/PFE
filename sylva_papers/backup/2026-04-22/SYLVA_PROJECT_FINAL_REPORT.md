@@ -137,9 +137,7 @@ L7: MetaTheory (元理论层)
 **形式化定义**:
 ```lean
 inductive Level
-  | L0 | L1 | L2 | L3 | L4 | L5 | L6 | L7
-  deriving DecidableEq, Inhabited
-```
+  | L0 | L1 | L2 | L3 | L4 | L5 | L6 | L7  deriving DecidableEq, Inhabited```
 
 #### 2.2.2 Sylva元理论公理 (M1-M7)
 

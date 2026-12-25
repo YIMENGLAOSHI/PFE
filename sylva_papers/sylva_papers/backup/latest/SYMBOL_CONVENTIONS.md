@@ -48,8 +48,8 @@
 | $K(L^{(n)})$ | 长度 $n$ 截断的描述复杂度 | — | 论文A 定义2.11 |
 | $K(L_n)$ | $L_n = L \cap \{0,1\}^n$ | — | 论文A 定义2.3 |
 | $\overline{K}(L)$ | 平均描述复杂度 | — | 论文A 第2.3节 |
-| $K_{\max}(L, n)$ | $\sup_{|x|=n} K(x \mid L)$ | `DescriptionComplexityMax` | Complexity.lean (骨架) |
-| $K_{\min}(L, n)$ | $\inf_{|x|=n} K(x \mid L)$ | `DescriptionComplexityMin` | Complexity.lean (骨架) |
+| $K_{\max}(L, n)$ | $\sup_{\vert x\vert =n} K(x \mid L)$ | `DescriptionComplexityMax` | Complexity.lean (骨架) |
+| $K_{\min}(L, n)$ | $\inf_{\vert x\vert =n} K(x \mid L)$ | `DescriptionComplexityMin` | Complexity.lean (骨架) |
 
 #### 2.1.3 熵与熵间隙
 
@@ -97,7 +97,7 @@
 | $\delta$ | 谱间隙 $\lambda_1 - \lambda_0$ | — | **核心符号** |
 | $\delta(n)$ | 规模 $n$ 的谱间隙 | — | SGH系列 |
 | $E_k$ | 第 $k$ 个特征空间 | — | 论文A 定理4.3 |
-| $|\psi_k\rangle$ | 第 $k$ 个本征态 | — | 论文B 定义2.2 |
+| $\vert \psi_k\rangle$ | 第 $k$ 个本征态 | — | 论文B 定义2.2 |
 | $\mu_L$ | 谱测度 | — | 论文A 定义4.4 |
 
 **冲突与解决方案**:
@@ -257,7 +257,7 @@
 | 3 | $\hat{H}$ vs $\mathcal{H}$ | 论文A vs 论文B | 统一使用 $\hat{H}$，$\mathcal{H}$ 仅用于变体 | 中 |
 | 4 | $\delta$ (谱间隙) vs $\delta$ (其他) | 谱理论 vs BSD/其他 | 谱间隙用 $\delta$ 或 $\Delta\lambda$，其他上下文加下标 | 中 |
 | 5 | $\lambda$ (特征值) vs $\lambda$ (扩展参数) | 谱理论 vs 图论 | 扩展图参数改用 $\lambda_{\text{exp}}$ 或 $\varepsilon$ | 中 |
-| 6 | `ClassP = {L | True}` vs 数学定义 | Lean骨架 vs 论文 | 代码注释标明骨架状态，数学定义以文档为准 | 高 |
+| 6 | `ClassP = {L \| True}` vs 数学定义 | Lean骨架 vs 论文 | 代码注释标明骨架状态，数学定义以文档为准 | 高 |
 | 7 | `hardyZ` vs `zetaHardyZ` | RH.lean vs ZetaVerifier.lean | 统一使用 `zetaHardyZ`，`hardyZ`标记弃用 | 低 |
 | 8 | `xi` (简化) vs 完整黎曼Xi | ZetaVerifier.lean | 代码注释标明简化版本 | 低 |
 | 9 | $K(V)$ (代数簇) vs $K(L)$ (语言) | 论文C vs 论文A | 通过参数类型区分，论文中明确说明 | 中 |

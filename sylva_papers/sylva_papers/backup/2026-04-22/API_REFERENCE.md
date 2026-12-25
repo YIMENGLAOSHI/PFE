@@ -127,10 +127,7 @@ inductive ReductionType
   | good          -- Good reduction
   | splitMulti    -- Split multiplicative
   | nonSplitMulti -- Non-split multiplicative  
-  | additive      -- Additive reduction
-  deriving DecidableEq
-```
-Classification of reduction types at a prime p.
+  | additive      -- Additive reduction  deriving DecidableEq```Classification of reduction types at a prime p.
 
 **Constructors**:
 - `good`: Curve remains non-singular modulo p
@@ -677,10 +674,7 @@ Formalization of the Cook-Levin theorem: SAT is NP-complete. Includes Boolean ci
 inductive GateType
   | and
   | or
-  | not
-  deriving DecidableEq, Repr
-```
-Boolean gate types.
+  | not  deriving DecidableEq, Repr```Boolean gate types.
 
 ---
 
@@ -688,10 +682,7 @@ Boolean gate types.
 ```lean
 inductive CircuitNode
   | input (idx : ℕ)
-  | gate (gt : GateType) (left right : ℕ)
-  deriving DecidableEq, Repr
-```
-Circuit node: either an input variable or a logic gate.
+  | gate (gt : GateType) (left right : ℕ)  deriving DecidableEq, Repr```Circuit node: either an input variable or a logic gate.
 
 **Constructors**:
 - `input idx`: Input node with index
@@ -785,10 +776,7 @@ Evaluate circuit with given input assignment at outputIdx.
 ```lean
 inductive Literal
   | pos (var : ℕ)
-  | neg (var : ℕ)
-  deriving DecidableEq, Repr
-```
-Literal: positive or negative variable.
+  | neg (var : ℕ)  deriving DecidableEq, Repr```Literal: positive or negative variable.
 
 **Operations**:
 ```lean
@@ -1043,10 +1031,7 @@ Encode CNF as boolean list (simplified).
 #### `GateType`
 ```lean
 inductive GateType
-  | and | or | not | input : ℕ → GateType | const : Bool → GateType
-  deriving DecidableEq
-```
-Extended gate types with inputs and constants.
+  | and | or | not | input : ℕ → GateType | const : Bool → GateType  deriving DecidableEq```Extended gate types with inputs and constants.
 
 ---
 

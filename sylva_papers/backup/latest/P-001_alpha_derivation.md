@@ -1,3 +1,17 @@
+---
+title: "精细结构常数 α 的因果网络涌现推导"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "精细结构常数"
+  - "因果网络"
+  - "涌现理论"
+  - "拓扑量子化"
+  - "离散时空"
+  - "电荷涌现"
+---
 # 精细结构常数 α 的因果网络涌现推导
 
 **作者**: Sylva Framework Development Team  

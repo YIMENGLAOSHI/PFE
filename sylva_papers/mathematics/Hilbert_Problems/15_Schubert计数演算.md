@@ -203,8 +203,7 @@ inductive SymmetryClass
   | AII  -- T² = -1
   | CII  -- T² = -1, C² = -1
   | C    -- P² = -1
-  | CI   -- T² = +1, P² = -1
-  deriving DecidableEq, Repr
+  | CI   -- T² = +1, P² = -1  deriving DecidableEq, Repr
 
 -- Kitaev周期表：对称性类与维度决定拓扑不变量
 -- 类似于Schubert演算中Young diagram决定相交数

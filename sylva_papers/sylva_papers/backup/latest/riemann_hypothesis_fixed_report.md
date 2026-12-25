@@ -112,11 +112,7 @@ theorem verify_rh_first_four_zeros :
       | 1 => ZETA_ZERO_2 
       | 2 => ZETA_ZERO_3 
       | 3 => ZETA_ZERO_4 
-      | _ => 0) ∈ criticalLine := by
-  intro i
-  fin_cases i <;> simp [onCriticalLine, criticalLine, ZETA_ZERO_1, ZETA_ZERO_2, ZETA_ZERO_3, ZETA_ZERO_4]
-  all_goals norm_num
-```
+      | _ => 0) ∈ criticalLine := by  intro i  fin_cases i <;> simp [onCriticalLine, criticalLine, ZETA_ZERO_1, ZETA_ZERO_2, ZETA_ZERO_3, ZETA_ZERO_4]  all_goals norm_num```
 
 ---
 

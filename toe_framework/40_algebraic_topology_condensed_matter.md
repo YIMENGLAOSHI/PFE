@@ -1,3 +1,19 @@
+---
+title: "40. 代数拓扑与凝聚态物理"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "拓扑绝缘体"
+  - "Chern数"
+  - "Z₂不变量"
+  - "K-理论"
+  - "Tenfold way"
+  - "同调理论"
+  - "缺陷拓扑"
+  - "量子反常"
+---
 # 40. 代数拓扑与凝聚态物理
 
 ## Algebraic Topology and Condensed Matter Physics

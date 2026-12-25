@@ -304,9 +304,7 @@ def SATSatisfiabilityVerifier (φ : CNFFormula) (assignment : Assignment) : Bool
     clause.literals.any (fun lit =>
       match lit with
       | Literal.pos var => assignment.getD var false
-      | Literal.neg var => !assignment.getD var false
-    )
-  )
+      | Literal.neg var => !assignment.getD var false    )  )
 
 /-- **Cook-Levin 定理（完整陈述）**
     SAT 是 NP-完全的：

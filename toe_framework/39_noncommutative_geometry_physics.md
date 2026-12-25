@@ -1,3 +1,18 @@
+---
+title: "非交换几何与物理实现 (Noncommutative Geometry and Physical Implementation)"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "非交换几何"
+  - "谱三元组"
+  - "Connes重建定理"
+  - "标准模型"
+  - "Higgs机制"
+  - "弦理论"
+  - "量子引力"
+---
 # 非交换几何与物理实现 (Noncommutative Geometry and Physical Implementation)
 
 ## 摘要
@@ -75,8 +90,7 @@ Connes的回答是：非交换C*-代数定义了一类"虚拟"的非交换空间
 **定义 2.1.1 (Banach代数)** Banach代数 $\mathcal{A}$ 是复数域 $\mathbb{C}$ 上的代数，配备完备范数 $||\cdot||$ 满足：
 
 $$
-||ab|| \leq ||a|| \cdot ||b||, \quad \forall a, b \in \mathcal{A}
-$$
+|\|ab\|| \leq |\|a\|| \cdot |\|b\||, \quad \forall a, b \in \mathcal{A}$$
 
 **定义 2.1.2 (C*-代数)** C*-代数 $\mathcal{A}$ 是Banach代数，配备对合运算 $*: \mathcal{A} \to \mathcal{A}$ 满足：
 
@@ -119,8 +133,7 @@ $$
 需验证这是良定义的：若 $[b_1] = [b_2]$，则 $\omega((b_1 - b_2)^*(b_1 - b_2)) = 0$，由Cauchy-Schwarz不等式，对任意 $a \in \mathcal{A}$：
 
 $$
-|\omega(b_1^* a^* a b_1) - \omega(b_2^* a^* a b_2)| \leq 2\sqrt{\omega(b_1^* a^* a b_1) \cdot \omega((b_1 - b_2)^*(b_1 - b_2))} = 0
-$$
+\|\omega(b_1^* a^* a b_1) - \omega(b_2^* a^* a b_2)\| \leq 2\sqrt{\omega(b_1^* a^* a b_1) \cdot \omega((b_1 - b_2)^*(b_1 - b_2))} = 0$$
 
 故 $\pi_\omega(a)$ 良定义。取 $\xi_\omega = [1_\mathcal{A}]$，则循环性质成立。$\square$
 

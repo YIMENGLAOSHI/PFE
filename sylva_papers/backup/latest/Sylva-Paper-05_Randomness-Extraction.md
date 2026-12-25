@@ -1,3 +1,17 @@
+---
+title: "随机性提取与熵间隙"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "随机性提取器"
+  - "伪随机生成器"
+  - "计算熵"
+  - "熵间隙"
+  - "去随机化"
+  - "$\mathsf{BPP}$"
+---
 # 随机性提取与熵间隙
 
 ## 基于描述复杂度的计算熵间隙与 $\mathsf{P} \neq \mathsf{NP}$ 等价性（V）

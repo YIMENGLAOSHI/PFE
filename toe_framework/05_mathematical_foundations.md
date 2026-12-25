@@ -515,8 +515,7 @@ $$\text{Id}_A(a, b) \cong \text{Path}_A(a, b)$$
 ```
 inductive Circle : Type where
   | base : Circle
-  | loop : base = base
-```
+  | loop : base = base```
 
 - **点构造子**：`base`（0维）
 - **路径构造子**：`loop`（1维循环）
@@ -529,8 +528,7 @@ inductive Circle : Type where
 inductive CausalNetwork (V : Type) (E : V → V → Type) : Type where
   | vertex : V → CausalNetwork V E
   | edge : (u v : V) → E u v → vertex u = vertex v
-  | acyclic : (p : v = w) → (q : w = v) → p · q ≠ refl_v
-```
+  | acyclic : (p : v = w) → (q : w = v) → p · q ≠ refl_v```
 
 ### 5.3 关键定理
 
@@ -550,8 +548,7 @@ $$(A =_\mathcal{U} B) \simeq (A \simeq B)$$
 inductive PathIntegral (M : Manifold) (F : Field M) : Type where
   | config : F → PathIntegral M F
   | path : (γ : [0,1] → F) → config (γ 0) = config (γ 1)
-  | measure : Π (f : F), ℝ
-```
+  | measure : Π (f : F), ℝ```
 
 积分值为：
 

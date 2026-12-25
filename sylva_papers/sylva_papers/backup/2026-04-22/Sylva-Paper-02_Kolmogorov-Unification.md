@@ -1,3 +1,16 @@
+---
+title: "描述复杂度与Kolmogorov复杂度的统一框架"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "描述复杂度"
+  - "Kolmogorov复杂度"
+  - "形式语言"
+  - "正则语言"
+  - "信息论"
+---
 # 描述复杂度与Kolmogorov复杂度的统一框架
 
 ## A Unified Framework for Description Complexity and Kolmogorov Complexity

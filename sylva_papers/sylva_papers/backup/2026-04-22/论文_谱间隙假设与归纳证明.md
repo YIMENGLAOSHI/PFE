@@ -1,3 +1,17 @@
+---
+title: "谱间隙假设与P≠NP的归纳证明路径"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "谱间隙假设"
+  - "熵间隙谱定理"
+  - "P≠NP"
+  - "归纳证明"
+  - "计算复杂性"
+  - "描述复杂度"
+---
 # 谱间隙假设与P≠NP的归纳证明路径
 
 ## Spectral Gap Hypothesis and the Inductive Proof Path to P≠NP
@@ -535,7 +549,7 @@ $$\text{SGH}: \lambda_1 \geq c \cdot \log n \quad \Rightarrow \quad \text{P} \ne
 |------|------|
 | $\mathcal{H}$ | 描述复杂度哈密顿量 |
 | $\lambda_k$ | 第 $k$ 个本征值 |
-| $|\psi_k\rangle$ | 第 $k$ 个本征态 |
+| $\vert \psi_k\rangle$ | 第 $k$ 个本征态 |
 | $K(L)$ | 语言 $L$ 的描述复杂度 |
 | $\Delta H$ | 计算熵间隙 |
 | SGH | 谱间隙假设 |

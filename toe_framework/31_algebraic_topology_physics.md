@@ -1,3 +1,18 @@
+---
+title: "31. 代数拓扑与物理：同调、上同调与纤维丛的深层结构"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "同调论"
+  - "上同调"
+  - "纤维丛"
+  - "特征类"
+  - "指标定理"
+  - "拓扑量子场论"
+  - "CNF层化网络"
+---
 # 31. 代数拓扑与物理：同调、上同调与纤维丛的深层结构
 
 ## Algebraic Topology and Physics: Homology, Cohomology, and the Deep Structure of Fiber Bundles

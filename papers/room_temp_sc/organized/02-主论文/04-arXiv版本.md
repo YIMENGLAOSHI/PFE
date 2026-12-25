@@ -1,3 +1,17 @@
+---
+title: "On the Necessity of Room-Temperature Superconductivity in Engineered Strong-Coupling Systems"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "room-temperature superconductivity"
+  - "Eliashberg theory"
+  - "strong electron-phonon coupling"
+  - "hydrogen-rich compounds"
+  - "materials design"
+  - "first-principles calculations"
+---
 # On the Necessity of Room-Temperature Superconductivity in Engineered Strong-Coupling Systems
 
 ## Complete Technical Version (arXiv Preprint)

@@ -79,13 +79,11 @@ Q_ω = ∫_X ω ∧ e^(-F) ∈ H^{even}(X, ℚ)
 
 **Step 3**: Map to BPS state in IIA string theory:
 ```
-|BPS_ω⟩ = exp(i∫_X C ∧ Q_ω) |0⟩_RR
-```
+\|BPS_ω⟩ = exp(i∫_X C ∧ Q_ω) \|0⟩_RR```
 
 **Step 4**: Apply holographic duality:
 ```
-|BPS_ω⟩ ↔ |Ψ_ω⟩ ∈ ℋ_{568} (ground state of code)
-```
+\|BPS_ω⟩ ↔ \|Ψ_ω⟩ ∈ ℋ_{568} (ground state of code)```
 
 **Step 5**: Extract entanglement pattern:
 ```
@@ -140,8 +138,7 @@ where:
 **Conjecture**: BPS states are EI maximizers:
 
 ```
-|BPS_ω⟩ = argmax_{|Ψ⟩ ∈ ℋ_{568}} EI(|Ψ⟩) subject to charge Q_ω
-```
+\|BPS_ω⟩ = argmax_{\|Ψ⟩ ∈ ℋ_{568}} EI(\|Ψ⟩) subject to charge Q_ω```
 
 ---
 

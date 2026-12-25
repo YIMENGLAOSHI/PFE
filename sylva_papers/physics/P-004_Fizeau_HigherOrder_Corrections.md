@@ -183,9 +183,7 @@ theorem fizeauExpansion (c n v : ℝ) (hc : c > 0) (hn : n > 0) (h : |v| < c) :
   sorry -- Proof by Taylor series
 
 theorem quantumGravityCorrectionMagnitude (ℓP λ : ℝ) (hℓP : ℓP > 0) (hλ : λ > 0) :
-    |ℓP^2 / λ^2| ≤ (1.616e-35)^2 / (500e-9)^2 := by
-  norm_num
-```
+    \|ℓP^2 / λ^2\| ≤ (1.616e-35)^2 / (500e-9)^2 := by  norm_num```
 
 ---
 

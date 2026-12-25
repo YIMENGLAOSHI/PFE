@@ -86,7 +86,7 @@ The BSD conjecture becomes: *The algebraic rank equals the analytic rank because
 |--------|-------------|------------------|
 | Object | Mass gap Δ | Spectral gap λ_1(A₅₆₈^{YM}) |
 | Hamiltonian | H_{YM} | π_{YM}(H_{568}) |
-| Vacuum | |0⟩ | A₅₆₈^{vac} fixed point |
+| Vacuum | \|0⟩ | A₅₆₈^{vac} fixed point |
 
 **A₅₆₈ Expression:**
 ```

@@ -55,7 +55,7 @@
 |------|--------|------|------|
 | 117 | `eta_zeta_relation` | 中等 | s ≠ -n 的条件证明 |
 | 120 | `eta_zeta_relation` | 中等 | Gamma反射公式 |
-| 304 | `zFunction_zero_iff_zeta_zero` | 中等 | Z(t) = ±|ζ| 恒等式 |
+| 304 | `zFunction_zero_iff_zeta_zero` | 中等 | Z(t) = ±\|ζ\| 恒等式 |
 | 356 | `newton_convergence` | 中等 | Banach不动点定理 |
 
 ### 2.3 RiemannHypothesis.lean (5个Sorry)

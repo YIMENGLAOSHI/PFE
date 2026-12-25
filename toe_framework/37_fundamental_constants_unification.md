@@ -1,3 +1,19 @@
+---
+title: "基本物理常数的统一理论框架"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "基本物理常数"
+  - "自然单位制"
+  - "层级问题"
+  - "弦理论"
+  - "圈量子引力"
+  - "信息论"
+  - "SYLVA架构"
+  - "变常数理论"
+---
 # 基本物理常数的统一理论框架
 # Fundamental Constants Unification Theory Framework
 

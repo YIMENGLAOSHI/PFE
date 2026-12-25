@@ -38,14 +38,12 @@ EPR的推理链条如下：
 考虑一对处于自旋单态的纠缠粒子：
 
 $$
-|\Psi^-\rangle = \frac{1}{\sqrt{2}}\left(|\uparrow\rangle_1|\downarrow\rangle_2 - |\downarrow\rangle_1|\uparrow\rangle_2\right)
-$$
+\|\Psi^-\rangle = \frac{1}{\sqrt{2}}\left(\|\uparrow\rangle_1|\downarrow\rangle_2 - \|\downarrow\rangle_1\|\uparrow\rangle_2\right)$$
 
 在定域隐变量理论的框架下，贝尔推导出了著名的CHSH不等式：
 
 $$
-|S| = |E(a,b) - E(a,b') + E(a',b) + E(a',b')| \leq 2
-$$
+\|S\| = \|E(a,b) - E(a,b') + E(a',b) + E(a',b')\| \leq 2$$
 
 其中 $E(a,b)$ 表示当测量方向分别为 $a$ 和 $b$ 时的关联函数：
 
@@ -92,8 +90,7 @@ $$
 在CNF中，纠缠态 $|\Psi_{AB}\rangle$ 被解释为层间连接的张量表示：
 
 $$
-|\Psi_{AB}\rangle \longleftrightarrow \mathcal{C}_{AB} \subset L^{-1}(l_i) \times L^{-1}(l_j)
-$$
+|\Psi_{AB}\rangle \longleftrightarrow \mathcal{C}_{AB} \subset L^{-1}(l_i) \times L^{-1}(l_j)$$
 
 其中 $\mathcal{C}_{AB}$ 是连接粒子A和B所在层级的层间通道。关键洞见在于：**纠缠粒子并非两个独立的经典客体，而是同一个因果结构在不同空间位置上的投影**。
 
@@ -134,9 +131,7 @@ $$
 
 2. **非定域相关性**：测量结果关联超出任何经典隐变量理论所能解释的范围，满足
    $$
-   |\langle A \otimes B \rangle - \langle A \rangle \langle B \rangle| > C_{Bell}
-   $$
-   其中 $C_{Bell}$ 是经典关联的上界。
+   \|\langle A \otimes B \rangle - \langle A \rangle \langle B \rangle\| > C_{Bell}   $$   其中 $C_{Bell}$ 是经典关联的上界。
 
 3. **层间相位相干**：纠缠关联包含不可约的量子相位
    $$
@@ -165,8 +160,7 @@ CNF的核心洞见是：量子纠缠不是"某种我们尚未理解的经典关�
 考虑双缝干涉实验的量子版本：单个光子通过双缝后，在其路径上放置标记装置（which-way detector），记录光子通过了哪一条缝。根据量子力学，路径信息的获取会破坏干涉图样，因为系统的状态变为：
 
 $$
-|\Psi\rangle = \frac{1}{\sqrt{2}}\left(|1\rangle_A |\text{detected at } 1\rangle_D + |2\rangle_A |\text{detected at } 2\rangle_D\right)
-$$
+\|\Psi\rangle = \frac{1}{\sqrt{2}}\left(\|1\rangle_A |\text{detected at } 1\rangle_D + |2\rangle_A |\text{detected at } 2\rangle_D\right)$$
 
 其中下标 $A$ 表示原子/光子，$D$ 表示探测器。由于路径状态与探测器状态纠缠，干涉项被抑制。
 
@@ -177,8 +171,7 @@ Kimble实验的具体设置涉及原子干涉仪：原子经过双缝后，其�
 数学上，擦除操作对应于将探测基从 $\{|1\rangle_D, |2\rangle_D\}$ 旋转到叠加基：
 
 $$
-|+\rangle_D = \frac{1}{\sqrt{2}}(|1\rangle_D + |2\rangle_D), \quad |-\rangle_D = \frac{1}{\sqrt{2}}(|1\rangle_D - |2\rangle_D)
-$$
+\|+\rangle_D = \frac{1}{\sqrt{2}}(\|1\rangle_D + |2\rangle_D), \quad \|-\rangle_D = \frac{1}{\sqrt{2}}(\|1\rangle_D - |2\rangle_D)$$
 
 在 $|\pm\rangle_D$ 基下进行后选择，干涉条纹重新出现。
 
@@ -441,8 +434,7 @@ $$
 **相位传播**则不同。量子纠缠态包含相位关联：
 
 $$
-|\Psi_{AB}\rangle = \frac{1}{\sqrt{2}}(|0\rangle_A|1\rangle_B + e^{i\phi}|1\rangle_A|0\rangle_B)
-$$
+\|\Psi_{AB}\rangle = \frac{1}{\sqrt{2}}(\|0\rangle_A\|1\rangle_B + e^{i\phi}\|1\rangle_A|0\rangle_B)$$
 
 当A选择不同的测量基时，B的测量结果统计分布会相应变化。但关键在于：B只有在与A经典通信（速度 $\leq c$）后，才能识别这种统计关联。
 

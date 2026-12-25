@@ -1,3 +1,18 @@
+---
+title: "第四十四篇：粒子物理与标准模型深化"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "标准模型"
+  - "规范对称性"
+  - "希格斯机制"
+  - "CKM矩阵"
+  - "重整化群"
+  - "中微子质量"
+  - "超对称"
+---
 # 第四十四篇：粒子物理与标准模型深化
 
 ## Particle Physics and the Standard Model: Deepening Perspectives

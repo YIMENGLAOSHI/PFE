@@ -1,3 +1,19 @@
+---
+title: "谱间隙假设与P≠NP的归纳证明路径"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "谱间隙假设"
+  - "熵间隙谱定理"
+  - "P≠NP"
+  - "归纳证明"
+  - "计算复杂性"
+  - "描述复杂度"
+  - "哈密顿量算符"
+  - "能谱结构"
+---
 # 谱间隙假设与P≠NP的归纳证明路径
 
 ## Spectral Gap Hypothesis and the Inductive Proof Path to P≠NP
@@ -312,7 +328,7 @@ SGH与论文01、08中的下界结果一致。
 
 定理（电路谱下界）：设C为计算布尔函数f: {0,1}ⁿ → {0,1}的电路，若f对应谱位置k，则：
 
-|C| · depth(C) · log |gate-types| = Ω(n·λₖ)
+\|C\| · depth(C) · log \|gate-types\| = Ω(n·λₖ)
 
 证明：电路可视为受限的并行计算模型。由论文04的三元权衡定理：T·S·K = Ω(n)。
 

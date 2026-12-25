@@ -1,3 +1,19 @@
+---
+title: "第五十六篇：量子场论重正化与有效场论"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "重正化"
+  - "重整化群"
+  - "有效场论"
+  - "SMEFT"
+  - "幂次计数"
+  - "匹配条件"
+  - "HQET"
+  - "NRQCD"
+---
 # 第五十六篇：量子场论重正化与有效场论
 
 ## Quantum Field Theory Renormalization and Effective Field Theory

@@ -1,3 +1,15 @@
+---
+title: "高能实验物理与对撞机唯象学"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "摘要"
+  - "目录"
+  - "引言"
+  - "1 高能物理实验的科学使命"
+---
 # 高能实验物理与对撞机唯象学
 ## High Energy Experimental Physics and Collider Phenomenology
 

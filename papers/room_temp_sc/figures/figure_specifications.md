@@ -1,3 +1,15 @@
+---
+title: "Figure Specifications for Manuscript"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "Description"
+  - "Specifications"
+  - "Data Required from A路"
+  - "Data Required from B路"
+---
 # Figure Specifications for Manuscript
 
 ## Figure 1: Theoretical Framework Schematic

@@ -1,3 +1,18 @@
+---
+title: "SGH弱化形式证明：从常数下界到超常数增长的突破路径"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "谱间隙假设"
+  - "弱化形式"
+  - "PCP定理"
+  - "扩展图"
+  - "Unique Games"
+  - "描述复杂度"
+  - "熵间隙"
+---
 # SGH弱化形式证明：从常数下界到超常数增长的突破路径
 
 ## Weakened Spectral Gap Hypothesis: A Path from Constant to Super-Constant Lower Bounds

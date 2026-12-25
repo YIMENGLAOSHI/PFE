@@ -1,3 +1,18 @@
+---
+title: "计算熵谱与量子信息论的统一框架"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "量子描述复杂度"
+  - "计算熵谱"
+  - "纠缠熵"
+  - "BQP"
+  - "量子优势"
+  - "冯·诺依曼熵"
+  - "谱间隙"
+---
 # 计算熵谱与量子信息论的统一框架
 ## Computational Entropy Spectrum and Quantum Information Theory: A Unified Framework
 
@@ -40,7 +55,7 @@
 | **核心度量** | 描述复杂度 $K(L)$ | 态的混合程度 $S(\rho) = -\text{tr}(\rho \log \rho)$ |
 | **极值态** | $K(L) = O(1)$（正则语言）| $S(\rho) = 0$（纯态）|
 | **最大熵** | $K(L) = \Theta(n)$（随机语言）| $S(\rho) = \log d$（最大混合态）|
-| **不可压缩性** | 不可压缩串 $K(x) \geq |x|$ | 最大纠缠态 $|\psi\rangle = \frac{1}{\sqrt{d}}\sum_i |i\rangle|i\rangle$ |
+| **不可压缩性** | 不可压缩串 $K(x) \geq \vert x\vert $ | 最大纠缠态 $\vert \psi\rangle = \frac{1}{\sqrt{d}}\sum_i \vert i\rangle\vert i\rangle$ |
 
 这一对比提示我们：两种熵可能存在统一的数学结构。
 

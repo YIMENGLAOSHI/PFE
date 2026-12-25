@@ -383,7 +383,7 @@ graph LR
 | LO-HVP | 领头阶强子真空极化 | §2.1 |
 | occurrence obstruction | 正表示论障碍 | §1.1 |
 | DIP2020 | Dörfler-Ikenmeyer-Panova (2020) | §1.1 |
-| aft | 分拆的 |λ| - λ₁ | §1.2 |
+| aft | 分拆的 \|λ\| - λ₁ | §1.2 |
 | TM1/TM2 | 单带/多带图灵机 | §3 |
 | fuel-based runN | 燃料型步数计数器 | §6.1 |
 | BdG | Bogoliubov-de Gennes | §3 |

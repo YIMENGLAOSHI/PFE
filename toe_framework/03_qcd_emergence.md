@@ -1,3 +1,15 @@
+---
+title: "强核力（QCD）的因果网络涌现推导"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "摘要"
+  - "理论基础：因果网络框架"
+  - "1 基本定义"
+  - "2 拓扑不变量"
+---
 # 强核力（QCD）的因果网络涌现推导
 
 ## 摘要

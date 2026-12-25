@@ -30,14 +30,7 @@ structure CircuitWellFormed (numInputs : ℕ) (nodes : List CircuitNode) where
 在 `evalNode` 中（第 61-67 行）:
 ```lean
 match h_eq : C.nodes.get ⟨idx, h⟩ with
-| CircuitNode.gate gt l r => 
-    have hl : l < idx := by
-      rcases C.hwf.gate_spec idx (by omega) h with ⟨gt', l', r', h_eq', hl', hr'⟩
-      rw [h_eq] at h_eq'
-      injection h_eq' with _ hl'' _
-      rw [← hl''] at hl'
-      exact hl'
-```
+\| CircuitNode.gate gt l r =>     have hl : l < idx := by      rcases C.hwf.gate_spec idx (by omega) h with ⟨gt', l', r', h_eq', hl', hr'⟩      rw [h_eq] at h_eq'      injection h_eq' with _ hl'' _      rw [← hl''] at hl'      exact hl'```
 
 此处 `h_eq` 的类型是 `C.nodes.get ⟨idx, h⟩ = CircuitNode.gate gt l r`（其中 `gt l r` 来自 `match` 绑定）。
 `gate_spec` 给出的 `h_eq'` 是 `nodes.get ⟨i, h⟩ = CircuitNode.gate gt' l' r'`。
@@ -70,30 +63,10 @@ def evalNode (C : BooleanCircuit) (state : CircuitState) (idx : ℕ) : Bool :=
   if h : idx < C.nodes.length then
     if h_input : idx < C.numInputs then
       match C.nodes.get ⟨idx, h⟩ with
-      | CircuitNode.input i => 
-          if h' : i < state.length then state.get ⟨i, h'⟩ else false
-      | _ => false
-    else
-      match h_eq : C.nodes.get ⟨idx, h⟩ with
-      | CircuitNode.gate gt l r => 
-          have hl : l < idx := by
-            rcases C.hwf.gate_spec idx (by omega) h with ⟨gt', l', r', h_eq', hl', hr'⟩
-            rw [h_eq] at h_eq'
-            injection h_eq' with _ hl'' _
-            rw [← hl''] at hl'
-            exact hl'
-          have hr : r < idx := by
-            rcases C.hwf.gate_spec idx (by omega) h with ⟨gt', l', r', h_eq', _, hr'⟩
-            rw [h_eq] at h_eq'
-            injection h_eq' with _ _ hr''
-            rw [← hr''] at hr'
-            exact hr'
-          evalGate gt (evalNode C state l) (evalNode C state r)
-      | _ => false
-  else
-    false
-termination_by idx
-```
+      | CircuitNode.input i =>           if h' : i < state.length then state.get ⟨i, h'⟩ else false
+      | _ => false    else      match h_eq : C.nodes.get ⟨idx, h⟩ with
+      | CircuitNode.gate gt l r =>           have hl : l < idx := by            rcases C.hwf.gate_spec idx (by omega) h with ⟨gt', l', r', h_eq', hl', hr'⟩            rw [h_eq] at h_eq'            injection h_eq' with _ hl'' _            rw [← hl''] at hl'            exact hl'          have hr : r < idx := by            rcases C.hwf.gate_spec idx (by omega) h with ⟨gt', l', r', h_eq', _, hr'⟩            rw [h_eq] at h_eq'            injection h_eq' with _ _ hr''            rw [← hr''] at hr'            exact hr'          evalGate gt (evalNode C state l) (evalNode C state r)
+      | _ => false  else    falsetermination_by idx```
 
 #### 问题分析
 
@@ -162,15 +135,7 @@ def evalNode (C : BooleanCircuit) (state : CircuitState) (idx : ℕ) : Bool :=
 一个常见的模式是使用 `let` 绑定配合 `by` 来进行 match：
 ```lean
       match h_eq : C.nodes.get ⟨idx, h⟩ with
-      | CircuitNode.gate gt l r => 
-          have hl : l < idx := ...
-          have hr : r < idx := ...
-          evalGate gt (evalNode C state l) (evalNode C state r)
-      termination_by idx
-      decreasing_by
-        simp_wf
-        first | exact hl | exact hr
-```
+      | CircuitNode.gate gt l r =>           have hl : l < idx := ...          have hr : r < idx := ...          evalGate gt (evalNode C state l) (evalNode C state r)      termination_by idx      decreasing_by        simp_wf        first | exact hl | exact hr```
 
 在较新版本的 Lean 4（包括 v4.29.0）中，`decreasing_by` 确实可以访问 `match` 分支内部使用 `have` 引入的证明**，如果这个 match 分支内有递归调用。这个改进是在近期的版本中加入的。但这不是 100% 保证的——需要验证。
 
@@ -360,8 +325,7 @@ have hr_eval := ih r hr (h_all r (by linarith))
 
 ```lean
 induction idx using Nat.strongInductionOn with
-| ind idx ih =>
-```
+| ind idx ih =>```
 
 `ih` 的类型是：`∀ m < idx, (∀ idx < C.nodes.length, assign idx = evalNode C input idx)` 吗？
 
@@ -372,8 +336,7 @@ induction idx using Nat.strongInductionOn with
 ```lean
 intro idx hidx
 induction idx using Nat.strongInductionOn with
-| ind idx ih =>
-```
+| ind idx ih =>```
 
 如果 `intro idx hidx` 后目标是 `assign idx = evalNode C input idx`，那么 `ih` 的类型是 `∀ m < idx, assign m = evalNode C input m`。
 
@@ -398,8 +361,7 @@ induction idx using Nat.strongInductionOn with
 ```lean
 intro idx hidx
 induction idx using Nat.strongInductionOn with
-| ind idx ih =>
-```
+| ind idx ih =>```
 
 在 `induction` 被执行时，目标只有 `assign idx = evalNode C input idx`，因为 `idx` 和 `hidx` 都被 intros 了。`induction` 不会自动 generalize `hidx`，**但 Lean 4 的 `induction` 会自动 generalize 所有依赖于归纳变量的假设**。因为 `hidx : idx < C.nodes.length` 依赖于 `idx`，所以 `hidx` 会被 generalize。
 
@@ -427,8 +389,7 @@ lemma all_gates_satisfied_implies_all_eval (C : BooleanCircuit) (assign : ℕ �
     ∀ idx < C.nodes.length, assign idx = evalNode C input idx := by
   intro idx hidx
   induction idx using Nat.strongInductionOn with
-  | ind idx ih =>
-```
+  | ind idx ih =>```
 
 `h_all` 是 `induction` 之前上下文的一部分，`h_all` 的类型不提及 `idx`，所以 `induction` 不会 generalize `h_all`。`ih` 的类型应该是 `∀ m < idx, assign m = evalNode C input m`。
 
@@ -502,8 +463,7 @@ apply tseitin_satisfies_cnf C input
 在 `circuit_eval_input_length`（第 300-335 行）中：
 ```lean
 induction idx using Nat.strongInductionOn with
-| ind idx ih =>
-```
+| ind idx ih =>```
 
 这里 `ih` 的使用：
 ```lean
@@ -545,10 +505,8 @@ have h_mem : c ∈ (List.range C.nodes.length).map (gateToCNF C) |>.flatten := b
 第 55-58 行：
 ```lean
 match C.nodes.get ⟨idx, h⟩ with
-| CircuitNode.input i => 
-    if h' : i < state.length then state.get ⟨i, h'⟩ else false
-| _ => false
-```
+| CircuitNode.input i =>     if h' : i < state.length then state.get ⟨i, h'⟩ else false
+| _ => false```
 
 根据 `input_spec`，当 `idx < C.numInputs` 时，节点必须是 `CircuitNode.input idx`。但这里的 match 绑定了变量 `i`，而没有约束 `i = idx`。
 
@@ -621,15 +579,8 @@ decreasing_by
 
 ```lean
       match h_eq : C.nodes.get ⟨idx, h⟩ with
-      | CircuitNode.gate gt l r => 
-          have hl : l < idx := ...
-          have hr : r < idx := ...
-          evalGate gt (evalNode C state l) (evalNode C state r)
-      | _ => false
-termination_by idx
-decreasing_by
-  all_goals simp_wf; try exact hl; try exact hr; try omega
-```
+      | CircuitNode.gate gt l r =>           have hl : l < idx := ...          have hr : r < idx := ...          evalGate gt (evalNode C state l) (evalNode C state r)
+      | _ => falsetermination_by idxdecreasing_by  all_goals simp_wf; try exact hl; try exact hr; try omega```
 
 在较新版本的 Lean 4 中，`decreasing_by` 确实可以使用 `match` 分支内定义的 `have`，因为递归调用在同一分支内。这个修复很大概率会让代码通过。
 

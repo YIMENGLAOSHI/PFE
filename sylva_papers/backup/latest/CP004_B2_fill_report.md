@@ -134,9 +134,7 @@ def SAT_verifier (x : List Bool) (cert : List Bool) : Bool :=
   match x, cert with
   | [], _ => false
   | _, [] => false
-  | enc, _assign =>
-    if enc.getLast? = some true then true else false
-```
+  | enc, _assign =>    if enc.getLast? = some true then true else false```
 
 ### 3. 模块化证明结构
 

@@ -1,3 +1,15 @@
+---
+title: "Floquet工程驱动高温超导理论：深度综述"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "目录"
+  - "引言与概览"
+  - "1 核心问题"
+  - "2 两条技术路线"
+---
 # Floquet工程驱动高温超导理论：深度综述
 
 > 收集时间：2026-06-03  

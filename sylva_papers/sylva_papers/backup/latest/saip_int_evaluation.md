@@ -253,8 +253,7 @@ structure TM (nStates : ℕ) where
 inductive TMSymbol
   | zero
   | one
-  | blank
-```
+  | blank```
 
 ### Key Definitions
 ```lean

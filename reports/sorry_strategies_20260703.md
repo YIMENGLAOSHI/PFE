@@ -3063,10 +3063,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -3101,10 +3099,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -3139,10 +3135,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -3177,10 +3171,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -3215,10 +3207,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -3253,10 +3243,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -3291,10 +3279,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -3329,10 +3315,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -3367,10 +3351,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -3405,10 +3387,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -3443,10 +3423,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -3481,10 +3459,8 @@ def Proportional (f g : ℝ → ℝ → ℝ) : Prop :=
 
 /-- 配对对称性变换 - 在群操作下的行为 -/\n\ndef applySymmetryOperation (op : SymmetryOperation) (ψ : PairingFunction) : PairingFunction :=
   match op with
-  | SymmetryOperation.inversion =>
-      fun k r => ψ k (-r)
-  | Symme
-```
+  | SymmetryOperation.inversion =>      fun k r => ψ k (-r)
+  | Symme```
 
 ### LLM 生成策略
 
@@ -4028,8 +4004,7 @@ theorem RS_hierarchy_solution
 theorem strong_CP_fine_tuning 
     (thetaBar : ℝ) 
     (h_exp : |neutron_EDM thetaBar| < 1.8 * 10 ^ (-26)) :
-    |thetaBar| < 7.5 * 10 ^ (-11)
-```
+    \|thetaBar\| < 7.5 * 10 ^ (-11)```
 
 ### LLM 生成策略
 
@@ -4134,8 +4109,7 @@ theorem WIMP_miracle
     (sigmav : ℝ) 
     (h_sigmav : sigmav ≈ 3 * 10 ^ (-26)) :
     let relic_density := 1.07 * 10 ^ 9 / (sigmav * 10 ^ 6)
-    |relic_density - 0.12| < 0.02
-```
+    \|relic_density - 0.12\| < 0.02```
 
 ### LLM 生成策略
 
@@ -4203,8 +4177,7 @@ theorem axion_dark_photon_mixing
 theorem string_fnl_small 
     (n_s : ℝ) 
     (h_ns : n_s ≈ 0.965) :
-    |string_inflation_fnl n_s| < 0.01
-```
+    \|string_inflation_fnl n_s\| < 0.01```
 
 ### LLM 生成策略
 

@@ -1,3 +1,18 @@
+---
+title: "时间-空间-描述复杂度的三元权衡理论"
+author: "TOE-SYLVA"
+date: "2026-12-14"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "时间复杂度"
+  - "空间复杂度"
+  - "描述复杂度"
+  - "权衡不等式"
+  - "计算熵"
+  - "非交换性"
+  - "量子计算"
+---
 # 时间-空间-描述复杂度的三元权衡理论
 
 ## The Time-Space-Description Complexity Tradeoff Theory
@@ -509,7 +524,7 @@ $$T \cdot S \cdot K \geq n^{1+\epsilon}$$
 
 | 语言类 | $T(n)$ | $S(n)$ | $K(L)$ | $T \cdot S \cdot K$ | 备注 |
 |--------|--------|--------|--------|---------------------|------|
-| 正则语言 | $O(n)$ | $O(1)$ | $O(\log |Q|)$ | $O(n)$ | 平凡 |
+| 正则语言 | $O(n)$ | $O(1)$ | $O(\log \vert Q\vert )$ | $O(n)$ | 平凡 |
 | 上下文无关 | $O(n^3)$ | $O(n^2)$ | $O(1)$ | $O(n^5)$ | CYK算法 |
 | 上下文敏感 | $O(2^n)$ | $O(n)$ | $O(1)$ | $O(n \cdot 2^n)$ | 线性有界 |
 | NP问题 | $n^{O(1)}$ | $n^{O(1)}$ | $O(n)$ | $n^{O(1)}$ | 假设P=NP |
